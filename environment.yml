@@ -1,0 +1,15 @@
+name: nextclamydia
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - nextflow>=22.10.0
+  - fastqc=0.11.9
+  - trimmomatic=0.39
+  - spades=3.15.5
+  - quast=5.2.0
+  - checkm-genome=1.2.2
+  - python=3.9
+  - matplotlib=3.5.1
+  - numpy=1.23.0
